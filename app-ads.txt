@@ -1,0 +1,4 @@
+# Paste the exact single line from:
+# AdMob -> Apps -> View all apps -> app-ads.txt
+# Example format (replace pub-XXXXXXXXXXXXXXXX with your real Publisher ID):
+google.com, pub-6130238828217405, DIRECT, f08c47fec0942fa0
